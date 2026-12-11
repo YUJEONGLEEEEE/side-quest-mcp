@@ -1,0 +1,13 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# deps / build
+node_modules/
+.venv/
+__pycache__/
+dist/
+.DS_Store
